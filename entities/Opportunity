@@ -1,0 +1,51 @@
+{
+  "name": "Opportunity",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the opportunity"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "Internship",
+        "Research",
+        "Competition",
+        "Scholarship",
+        "Fellowship",
+        "Hackathon"
+      ],
+      "description": "Category of the opportunity"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description of the opportunity"
+    },
+    "skills_required": {
+      "type": "string",
+      "description": "Comma-separated list of required skills"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date",
+      "description": "Application deadline"
+    },
+    "application_link": {
+      "type": "string",
+      "description": "URL to apply"
+    },
+    "organization": {
+      "type": "string",
+      "description": "Organization offering the opportunity"
+    }
+  },
+  "required": [
+    "title",
+    "type",
+    "description",
+    "skills_required",
+    "deadline",
+    "application_link"
+  ]
+}
